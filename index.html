@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PROLANCE</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#FAF5F0] text-[#30252A] antialiased [font-family:'DM_Sans',sans-serif]">
+
+  <header class="sticky top-0 z-50 border-b border-[#4B192D]/10 bg-white shadow-sm">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+
+      <a href="#home" class="flex items-center gap-2 text-xl font-extrabold text-[#4B192D] [font-family:'Plus_Jakarta_Sans',sans-serif]">
+        <span>PRO<span class="text-[#A6536D]">LANCE</span></span>
+        <span class="hidden rounded-full border border-[#E8BEC8] bg-[#F4E1E5] px-2 py-1 text-xs font-bold text-[#913D59] sm:inline-flex">
+          Freelance Marketplace
+        </span>
+      </a>
+
+      <div class="hidden items-center gap-8 lg:flex">
+        <a class="relative text-sm font-semibold text-[#30252A]/80 transition hover:text-[#70263F] after:absolute after:-bottom-[7px] after:left-0 after:h-0.5 after:w-0 after:rounded-full after:bg-[#913D59] after:transition-all after:duration-300 hover:after:w-full" href="#home">Home</a>
+
+        <a class="relative text-sm font-semibold text-[#30252A]/80 transition hover:text-[#70263F] after:absolute after:-bottom-[7px] after:left-0 after:h-0.5 after:w-0 after:rounded-full after:bg-[#913D59] after:transition-all after:duration-300 hover:after:w-full" href="#services">Services</a>
+
+        <a class="relative text-sm font-semibold text-[#30252A]/80 transition hover:text-[#70263F] after:absolute after:-bottom-[7px] after:left-0 after:h-0.5 after:w-0 after:rounded-full after:bg-[#913D59] after:transition-all after:duration-300 hover:after:w-full" href="#how-it-works">How It Works</a>
+
+        <a class="relative text-sm font-semibold text-[#30252A]/80 transition hover:text-[#70263F] after:absolute after:-bottom-[7px] after:left-0 after:h-0.5 after:w-0 after:rounded-full after:bg-[#913D59] after:transition-all after:duration-300 hover:after:w-full" href="#talent">Our Talent</a>
+
+        <a class="relative text-sm font-semibold text-[#30252A]/80 transition hover:text-[#70263F] after:absolute after:-bottom-[7px] after:left-0 after:h-0.5 after:w-0 after:rounded-full after:bg-[#913D59] after:transition-all after:duration-300 hover:after:w-full" href="#contact">Contact Us</a>
+      </div>
+
+      <div class="hidden items-center gap-3 lg:flex">
+        <a href="#services" class="rounded-full px-4 py-2 text-sm font-bold text-[#70263F] transition-all duration-300 ease-in-out hover:bg-[#F4E1E5]">Explore</a>
+
+        <a href="#contact" class="rounded-full bg-[#70263F] px-5 py-3 text-sm font-bold text-white shadow-md transition-all duration-300 ease-in-out hover:bg-[#4B192D]">
+          Get Started ↗
+        </a>
+      </div>
+
+      <button id="menuButton" class="flex h-10 w-10 items-center justify-center rounded-xl border border-[#4B192D]/10 text-[#4B192D] transition-all duration-300 ease-in-out hover:bg-[#F4E1E5] lg:hidden" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+    </nav>
+
+    <div id="mobileMenu" class="hidden border-t border-[#4B192D]/10 bg-white px-5 py-4 lg:hidden">
+      <div class="mx-auto flex max-w-7xl flex-col gap-4">
+
+        <a class="font-semibold text-[#30252A] transition-all duration-300 ease-in-out hover:text-[#70263F]" href="#home">Home</a>
+
+        <a class="font-semibold text-[#30252A] transition-all duration-300 ease-in-out hover:text-[#70263F]" href="#services">Services</a>
+
+        <a class="font-semibold text-[#30252A] transition-all duration-300 ease-in-out hover:text-[#70263F]" href="#how-it-works">How It Works</a>
+
+        <a class="font-semibold text-[#30252A] transition-all duration-300 ease-in-out hover:text-[#70263F]" href="#talent">Our Talent</a>
+
+        <a class="font-semibold text-[#30252A] transition-all duration-300 ease-in-out hover:text-[#70263F]" href="#contact">Contact Us</a>
+
+        <a href="#services" class="mt-1 rounded-full border border-[#70263F] px-5 py-3 text-center font-bold text-[#70263F] transition-all duration-300 ease-in-out hover:bg-[#F4E1E5]">
+          Explore
+        </a>
+
+        <a href="#contact" class="rounded-full bg-[#70263F] px-5 py-3 text-center font-bold text-white transition-all duration-300 ease-in-out hover:bg-[#4B192D]">
+          Get Started ↗
+        </a>
+
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="home" class="bg-[#FAF5F0]">
+      <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 py-16 sm:py-20 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-24">
+
+        <div>
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-[#E8BEC8] bg-white px-4 py-2 text-xs font-bold uppercase text-[#70263F]">
+            <span class="h-2 w-2 rounded-full bg-[#A6536D]"></span>
+            Talent meets opportunity
+          </div>
+
+          <h1 class="max-w-2xl text-4xl font-extrabold leading-tight text-[#351321] sm:text-5xl lg:text-6xl [font-family:'Plus_Jakarta_Sans',sans-serif]">
+            Great work starts with
+            <span class="text-[#913D59]">the right people.</span>
+          </h1>
+
+          <p class="mt-6 max-w-xl text-base leading-8 text-[#796D71] sm:text-lg">
+            Bring your ideas to life with skilled independent professionals. PROLANCE makes it easier to find the right talent, build meaningful partnerships, and get exceptional work done.
+          </p>
+
+          <div class="mt-7 grid grid-cols-1 gap-3 text-xs font-semibold text-[#30252A] sm:grid-cols-3 sm:gap-5 sm:text-sm">
+
+            <span class="flex items-start gap-2">
+              <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#E8F2E8] text-xs font-bold text-[#4B875B]">✓</span>
+              Vetted creative talent
+            </span>
+
+            <span class="flex items-start gap-2">
+              <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#E8F2E8] text-xs font-bold text-[#4B875B]">✓</span>
+              Clear project milestones
+            </span>
+
+            <span class="flex items-start gap-2">
+              <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#E8F2E8] text-xs font-bold text-[#4B875B]">✓</span>
+              Support at every step
+            </span>
+
+          </div>
+
+          <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+            <a href="#services" class="flex items-center justify-center gap-3 rounded-full bg-[#70263F] px-7 py-4 text-sm font-bold text-white shadow-md transition-all duration-300 ease-in-out hover:bg-[#4B192D]">
+              Find Your Talent <span class="text-lg">↗</span>
+            </a>
+
+            <a href="#how-it-works" class="flex items-center justify-center gap-2 rounded-full border border-[#4B192D]/20 bg-white px-7 py-4 text-sm font-bold text-[#4B192D] transition-all duration-300 ease-in-out hover:bg-[#F4E1E5]">
+              <span class="flex h-6 w-6 items-center justify-center rounded-full bg-[#F4E1E5] text-xs">▶</span>
+              See How It Works
+            </a>
+          </div>
+
+          <div class="mt-9 flex items-center gap-4">
+            <div class="flex -space-x-3">
+              <img class="h-9 w-9 rounded-full border-2 border-white object-cover" src="1.jpg" alt="PROLANCE community member">
+              <img class="h-9 w-9 rounded-full border-2 border-white object-cover" src="2.jpg" alt="PROLANCE community member">
+              <img class="h-9 w-9 rounded-full border-2 border-white object-cover" src="3.avif" alt="PROLANCE community member">
+            </div>
+
+            <p class="text-xs leading-5 text-[#796D71]">
+              <strong class="text-[#30252A]">A community built on great work.</strong>
+              <br>
+              Made for people who make things happen.
+            </p>
+          </div>
+        </div>
+
+        <div class="relative mx-auto w-full max-w-xl">
+
+          <div class="rounded-3xl border border-white bg-white p-3 shadow-lg sm:p-5">
+            <div class="rounded-3xl bg-[#FAF5F0] p-5 sm:p-7">
+
+              <div class="flex items-center justify-between">
+                <div>
+                  <p class="text-xs font-bold uppercase text-[#A6536D]">Your workspace</p>
+                  <h3 class="mt-1 text-lg font-extrabold text-[#351321] [font-family:'Plus_Jakarta_Sans',sans-serif]">Find your next expert</h3>
+                </div>
+
+                <span class="rounded-full bg-white px-3 py-2 text-xs font-bold text-[#56835C]">● Online</span>
+              </div>
+
+              <div class="mt-6 rounded-2xl bg-white p-4 shadow-sm">
+                <div class="flex items-center justify-between">
+
+                  <div class="flex items-center gap-3">
+                    <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-[#F4E1E5] text-xl">✦</div>
+
+                    <div>
+                      <p class="text-xs font-bold text-[#30252A]">Brand identity project</p>
+                      <p class="mt-1 text-xs text-[#796D71]">Design & creative</p>
+                    </div>
+                  </div>
+
+                  <span class="rounded-full bg-[#F0F5ED] px-3 py-1 text-xs font-bold text-[#63835A]">In progress</span>
+                </div>
+
+                <div class="mt-5 flex items-center justify-between text-xs font-semibold text-[#796D71]">
+                  <span>Project progress</span>
+                  <span class="text-[#70263F]">75%</span>
+                </div>
+
+                <div class="mt-2 h-2 overflow-hidden rounded-full bg-[#F4E1E5]">
+                  <div class="h-full w-3/4 rounded-full bg-[#913D59]"></div>
+                </div>
+
+                <div class="mt-4 flex items-center justify-between">
+                  <div class="flex -space-x-2">
+                    <img class="h-7 w-7 rounded-full border-2 border-white object-cover" src="4.jpg" alt="">
+                    <img class="h-7 w-7 rounded-full border-2 border-white object-cover" src="1.jpg" alt="">
+                  </div>
+
+                  <span class="text-xs font-semibold text-[#796D71]">2 experts collaborating</span>
+                </div>
+              </div>
+
+              <div class="mt-4 grid grid-cols-2 gap-3">
+
+                <div class="rounded-2xl bg-white p-4 shadow-sm">
+                  <p class="text-xs text-[#796D71]">Available talent</p>
+                  <p class="mt-1 text-2xl font-extrabold text-[#4B192D]">2.4k<span class="text-sm text-[#A6536D]">+</span></p>
+                  <p class="mt-1 text-xs text-[#63835A]">Across multiple skills</p>
+                </div>
+
+                <div class="rounded-2xl bg-[#70263F] p-4 text-white shadow-sm">
+                  <p class="text-xs text-white/70">Client satisfaction</p>
+                  <p class="mt-1 text-2xl font-extrabold">98<span class="text-sm">%</span></p>
+                  <p class="mt-1 text-xs text-[#E8BEC8]">Built on trust</p>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="absolute -bottom-5 -left-3 flex items-center gap-3 rounded-2xl border border-[#F4E1E5] bg-white px-4 py-3 shadow-lg sm:-left-8">
+            <span class="flex h-9 w-9 items-center justify-center rounded-full bg-[#EAF3E8] text-lg text-[#56835C]">✓</span>
+            <div>
+              <p class="text-xs font-extrabold text-[#30252A]">Great match found!</p>
+              <p class="text-xs text-[#796D71]">Your project is moving forward</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="bg-white py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-extrabold uppercase text-[#A6536D]">What we help you do</p>
+          <h2 class="mt-3 text-3xl font-extrabold text-[#351321] sm:text-4xl [font-family:'Plus_Jakarta_Sans',sans-serif]">
+            The right skills for every big idea.
+          </h2>
+          <p class="mt-4 leading-7 text-[#796D71]">
+            From a first draft to a full-scale launch, find specialists who can turn your plans into progress.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+
+          <article class="rounded-3xl border border-[#4B192D]/10 bg-white p-7 shadow-md transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-[#A6536D] hover:shadow-lg">
+            <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F4E1E5] text-2xl text-[#70263F]">✳</div>
+            <h3 class="mt-6 text-xl font-extrabold text-[#351321] [font-family:'Plus_Jakarta_Sans',sans-serif]">Creative & Design</h3>
+            <p class="mt-3 text-sm leading-7 text-[#796D71]">Build a brand people remember with thoughtful design and fresh creative direction.</p>
+
+            <ul class="mt-5 space-y-3 text-xs font-semibold text-[#30252A]">
+              <li>✓ Brand identity & graphic design</li>
+              <li>✓ UI/UX & web design</li>
+              <li>✓ Illustration & video editing</li>
+            </ul>
+
+            <a href="#contact" class="mt-7 inline-flex items-center gap-2 text-sm font-extrabold text-[#70263F] transition-all duration-300 ease-in-out hover:text-[#A6536D]">Explore services →</a>
+          </article>
+
+          <article class="rounded-3xl border border-[#4B192D]/10 bg-white p-7 shadow-md transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-[#A6536D] hover:shadow-lg">
+            <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F7EDE8] text-2xl text-[#70263F]">⌘</div>
+            <h3 class="mt-6 text-xl font-extrabold text-[#351321] [font-family:'Plus_Jakarta_Sans',sans-serif]">Development & Tech</h3>
+            <p class="mt-3 text-sm leading-7 text-[#796D71]">Turn complex ideas into reliable digital products with the right technical experts.</p>
+
+            <ul class="mt-5 space-y-3 text-xs font-semibold text-[#30252A]">
+              <li>✓ Web & app development</li>
+              <li>✓ E-commerce solutions</li>
+              <li>✓ Data & automation</li>
+            </ul>
+
+            <a href="#contact" class="mt-7 inline-flex items-center gap-2 text-sm font-extrabold text-[#70263F] transition-all duration-300 ease-in-out hover:text-[#A6536D]">Explore services →</a>
+          </article>
+
+          <article class="rounded-3xl border border-[#4B192D]/10 bg-white p-7 shadow-md transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-[#A6536D] hover:shadow-lg md:col-span-2 lg:col-span-1">
+            <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F4EAF0] text-2xl text-[#70263F]">✎</div>
+            <h3 class="mt-6 text-xl font-extrabold text-[#351321] [font-family:'Plus_Jakarta_Sans',sans-serif]">Marketing & Content</h3>
+            <p class="mt-3 text-sm leading-7 text-[#796D71]">Reach the right audience with clear messaging, smart strategy, and engaging content.</p>
+
+            <ul class="mt-5 space-y-3 text-xs font-semibold text-[#30252A]">
+              <li>✓ Social media management</li>
+              <li>✓ Copywriting & SEO</li>
+              <li>✓ Digital marketing strategy</li>
+            </ul>
+
+            <a href="#contact" class="mt-7 inline-flex items-center gap-2 text-sm font-extrabold text-[#70263F] transition-all duration-300 ease-in-out hover:text-[#A6536D]">Explore services →</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#70263F] py-12 text-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-5 text-center sm:grid-cols-4 lg:px-8">
+
+        <div>
+          <p class="text-4xl font-extrabold sm:text-5xl [font-family:'Plus_Jakarta_Sans',sans-serif]">2.4k<span class="text-[#E8BEC8]">+</span></p>
+          <p class="mt-2 text-xs font-semibold text-white sm:text-sm">Talented Freelancers</p>
+        </div>
+
+        <div>
+          <p class="text-4xl font-extrabold sm:text-5xl [font-family:'Plus_Jakarta_Sans',sans-serif]">8k<span class="text-[#E8BEC8]">+</span></p>
+          <p class="mt-2 text-xs font-semibold text-white sm:text-sm">Projects Completed</p>
+        </div>
+
+        <div>
+          <p class="text-4xl font-extrabold sm:text-5xl [font-family:'Plus_Jakarta_Sans',sans-serif]">98<span class="text-[#E8BEC8]">%</span></p>
+          <p class="mt-2 text-xs font-semibold text-white sm:text-sm">Client Satisfaction</p>
+        </div>
+
+        <div>
+          <p class="text-4xl font-extrabold sm:text-5xl [font-family:'Plus_Jakarta_Sans',sans-serif]">24<span class="text-[#E8BEC8]">/7</span></p>
+          <p class="mt-2 text-xs font-semibold text-white sm:text-sm">Helpful Support</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="how-it-works" class="bg-[#FAF5F0] py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+
+        <div class="flex flex-col justify-between gap-5 md:flex-row md:items-end">
+          <div class="max-w-2xl">
+            <p class="text-xs font-extrabold uppercase text-[#A6536D]">Simple from start to finish</p>
+            <h2 class="mt-3 text-3xl font-extrabold text-[#351321] sm:text-4xl [font-family:'Plus_Jakarta_Sans',sans-serif]">
+              A better way to get great work done.
+            </h2>
+          </div>
+
+          <p class="max-w-md text-sm leading-7 text-[#796D71]">
+            Less searching, more creating. Our process keeps every collaboration clear, focused, and moving in the right direction.
+          </p>
+        </div>
+
+        <div class="mt-11 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+
+          <article class="rounded-3xl border border-[#4B192D]/10 bg-white p-6 transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-[#A6536D] hover:shadow-md">
+            <span class="text-xs font-extrabold text-[#A6536D]">01 / DISCOVER</span>
+
+            <div class="mt-6 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F4E1E5] text-[#70263F]">
+              <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="10.8" cy="10.8" r="6.8"/>
+                <path d="m16 16 4.5 4.5"/>
+              </svg>
+            </div>
+
+            <h3 class="mt-5 text-lg font-extrabold text-[#351321] [font-family:'Plus_Jakarta_Sans',sans-serif]">Explore talent</h3>
+            <p class="mt-2 text-sm leading-6 text-[#796D71]">Browse skilled professionals and discover the expertise your project needs.</p>
+          </article>
+
+          <article class="rounded-3xl border border-[#4B192D]/10 bg-white p-6 transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-[#A6536D] hover:shadow-md">
+            <span class="text-xs font-extrabold text-[#A6536D]">02 / CONNECT</span>
+
+            <div class="mt-6 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F4E1E5] text-[#70263F]">
+              <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.07 0l-3 3A5 5 0 0 0 11 21.07l1.71-1.71"/>
+              </svg>
+            </div>
+
+            <h3 class="mt-5 text-lg font-extrabold text-[#351321] [font-family:'Plus_Jakarta_Sans',sans-serif]">Meet your match</h3>
+            <p class="mt-2 text-sm leading-6 text-[#796D71]">Compare portfolios, discuss your goals, and choose the right collaborator.</p>
+          </article>
+
+          <article class="rounded-3xl border border-[#4B192D]/10 bg-white p-6 transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-[#A6536D] hover:shadow-md">
+            <span class="text-xs font-extrabold text-[#A6536D]">03 / COLLABORATE</span>
+
+            <div class="mt-6 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F4E1E5] text-[#70263F]">
+              <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-6.5A7.5 7.5 0 1 1 20 11.5Z"/>
+                <path d="M8 11.5h.01M12 11.5h.01M16 11.5h.01" stroke-width="2.6"/>
+              </svg>
+            </div>
+
+            <h3 class="mt-5 text-lg font-extrabold text-[#351321] [font-family:'Plus_Jakarta_Sans',sans-serif]">Make progress</h3>
+            <p class="mt-2 text-sm leading-6 text-[#796D71]">Keep communication and project milestones clear from day one.</p>
+          </article>
+
+          <article class="rounded-3xl border border-[#4B192D]/10 bg-white p-6 transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-[#A6536D] hover:shadow-md">
+            <span class="text-xs font-extrabold text-[#A6536D]">04 / COMPLETE</span>
+
+            <div class="mt-6 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F4E1E5] text-[#70263F]">
+              <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 4h8v4.5a4 4 0 0 1-8 0V4Z"/>
+                <path d="M8 6H4v2a4 4 0 0 0 4 4M16 6h4v2a4 4 0 0 1-4 4M12 12.5V18M8.5 21h7M10 18h4"/>
+              </svg>
+            </div>
+
+            <h3 class="mt-5 text-lg font-extrabold text-[#351321] [font-family:'Plus_Jakarta_Sans',sans-serif]">Celebrate results</h3>
+            <p class="mt-2 text-sm leading-6 text-[#796D71]">Bring your idea across the finish line and build your next great thing.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="talent" class="bg-white py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-extrabold uppercase text-[#A6536D]">Meet the talent</p>
+          <h2 class="mt-3 text-3xl font-extrabold text-[#351321] sm:text-4xl [font-family:'Plus_Jakarta_Sans',sans-serif]">
+            People who make great work happen.
+          </h2>
+          <p class="mt-4 leading-7 text-[#796D71]">
+            A glimpse of the creative minds and problem-solvers you can connect with on PROLANCE.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+
+          <article class="group overflow-hidden rounded-3xl border border-[#4B192D]/10 bg-white shadow-md transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-[#A6536D] hover:shadow-lg">
+            <div class="relative h-52 overflow-hidden bg-[#F4E1E5]">
+              <img class="h-full w-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-105" src="1.jpg" alt="Portrait of a creative brand designer">
+
+              <div class="absolute inset-0 flex items-center justify-center gap-3 bg-[#351321]/50 opacity-0 transition-opacity duration-500 ease-in-out group-hover:opacity-100">
+                <a href="#" aria-label="Facebook profile" class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-sm font-extrabold text-[#70263F] transition-all duration-300 ease-in-out hover:bg-[#E8BEC8]">f</a>
+
+                <a href="#" aria-label="Instagram profile" class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[#70263F] transition-all duration-300 ease-in-out hover:bg-[#E8BEC8]">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.8" r="1" fill="currentColor" stroke="none"/>
+                  </svg>
+                </a>
+
+                <a href="#" aria-label="Twitter profile" class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[#70263F] transition-all duration-300 ease-in-out hover:bg-[#E8BEC8]">
+                  <svg viewBox="0 0 24 24" class="h-4 w-4" fill="currentColor">
+                    <path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.3l7.3-8.4L1.8 2h6.5l4.5 6.8L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/>
+                  </svg>
+                </a>
+              </div>
+
+              <span class="absolute bottom-3 left-3 rounded-full bg-white px-3 py-1 text-xs font-bold text-[#70263F]">Top rated</span>
+            </div>
+
+            <div class="p-5">
+              <h3 class="font-extrabold text-[#351321] [font-family:'Plus_Jakarta_Sans',sans-serif]">Maya Hassan</h3>
+              <p class="mt-1 text-xs font-semibold text-[#A6536D]">Brand & Visual Designer</p>
+              <p class="mt-3 text-xs leading-5 text-[#796D71]">Creates thoughtful visual identities that help brands stand out.</p>
+
+              <div class="mt-4 flex items-center justify-between border-t border-[#4B192D]/10 pt-4 text-xs">
+                <span class="font-bold text-[#30252A]">★ 4.9 <span class="font-normal text-[#796D71]">(86 reviews)</span></span>
+                <a href="#" class="font-bold text-[#70263F] transition-all duration-300 ease-in-out hover:text-[#A6536D] hover:underline">View profile ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-3xl border border-[#4B192D]/10 bg-white shadow-md transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-[#A6536D] hover:shadow-lg">
+            <div class="relative h-52 overflow-hidden bg-[#F4E1E5]">
+              <img class="h-full w-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-105" src="2.jpg" alt="Portrait of a web developer">
+
+              <div class="absolute inset-0 flex items-center justify-center gap-3 bg-[#351321]/50 opacity-0 transition-opacity duration-500 ease-in-out group-hover:opacity-100">
+                <a href="#" aria-label="Facebook profile" class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-sm font-extrabold text-[#70263F] transition-all duration-300 ease-in-out hover:bg-[#E8BEC8]">f</a>
+
+                <a href="#" aria-label="Instagram profile" class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[#70263F] transition-all duration-300 ease-in-out hover:bg-[#E8BEC8]">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.8" r="1" fill="currentColor" stroke="none"/>
+                  </svg>
+                </a>
+
+                <a href="#" aria-label="Twitter profile" class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[#70263F] transition-all duration-300 ease-in-out hover:bg-[#E8BEC8]">
+                  <svg viewBox="0 0 24 24" class="h-4 w-4" fill="currentColor">
+                    <path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.3l7.3-8.4L1.8 2h6.5l4.5 6.8L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/>
+                  </svg>
+                </a>
+              </div>
+
+              <span class="absolute bottom-3 left-3 rounded-full bg-white px-3 py-1 text-xs font-bold text-[#70263F]">Rising talent</span>
+            </div>
+
+            <div class="p-5">
+              <h3 class="font-extrabold text-[#351321] [font-family:'Plus_Jakarta_Sans',sans-serif]">Omar Adel</h3>
+              <p class="mt-1 text-xs font-semibold text-[#A6536D]">Web Developer</p>
+              <p class="mt-3 text-xs leading-5 text-[#796D71]">Builds polished, accessible websites and smooth digital experiences.</p>
+
+              <div class="mt-4 flex items-center justify-between border-t border-[#4B192D]/10 pt-4 text-xs">
+                <span class="font-bold text-[#30252A]">★ 5.0 <span class="font-normal text-[#796D71]">(54 reviews)</span></span>
+                <a href="#" class="font-bold text-[#70263F] transition-all duration-300 ease-in-out hover:text-[#A6536D] hover:underline">View profile ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-3xl border border-[#4B192D]/10 bg-white shadow-md transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-[#A6536D] hover:shadow-lg">
+            <div class="relative h-52 overflow-hidden bg-[#F4E1E5]">
+              <img class="h-full w-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-105" src="3.avif" alt="Portrait of a marketing strategist">
+
+              <div class="absolute inset-0 flex items-center justify-center gap-3 bg-[#351321]/50 opacity-0 transition-opacity duration-500 ease-in-out group-hover:opacity-100">
+                <a href="#" aria-label="Facebook profile" class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-sm font-extrabold text-[#70263F] transition-all duration-300 ease-in-out hover:bg-[#E8BEC8]">f</a>
+
+                <a href="#" aria-label="Instagram profile" class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[#70263F] transition-all duration-300 ease-in-out hover:bg-[#E8BEC8]">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.8" r="1" fill="currentColor" stroke="none"/>
+                  </svg>
+                </a>
+
+                <a href="#" aria-label="Twitter profile" class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[#70263F] transition-all duration-300 ease-in-out hover:bg-[#E8BEC8]">
+                  <svg viewBox="0 0 24 24" class="h-4 w-4" fill="currentColor">
+                    <path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.3l7.3-8.4L1.8 2h6.5l4.5 6.8L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/>
+                  </svg>
+                </a>
+              </div>
+
+              <span class="absolute bottom-3 left-3 rounded-full bg-white px-3 py-1 text-xs font-bold text-[#70263F]">Top rated</span>
+            </div>
+
+            <div class="p-5">
+              <h3 class="font-extrabold text-[#351321] [font-family:'Plus_Jakarta_Sans',sans-serif]">Sara Nabil</h3>
+              <p class="mt-1 text-xs font-semibold text-[#A6536D]">Marketing Strategist</p>
+              <p class="mt-3 text-xs leading-5 text-[#796D71]">Turns audience insights into clear, effective growth strategies.</p>
+
+              <div class="mt-4 flex items-center justify-between border-t border-[#4B192D]/10 pt-4 text-xs">
+                <span class="font-bold text-[#30252A]">★ 4.9 <span class="font-normal text-[#796D71]">(72 reviews)</span></span>
+                <a href="#" class="font-bold text-[#70263F] transition-all duration-300 ease-in-out hover:text-[#A6536D] hover:underline">View profile ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-3xl border border-[#4B192D]/10 bg-white shadow-md transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-[#A6536D] hover:shadow-lg">
+            <div class="relative h-52 overflow-hidden bg-[#F4E1E5]">
+              <img class="h-full w-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-105" src="4.jpg" alt="Portrait of a content writer">
+
+              <div class="absolute inset-0 flex items-center justify-center gap-3 bg-[#351321]/50 opacity-0 transition-opacity duration-500 ease-in-out group-hover:opacity-100">
+                <a href="#" aria-label="Facebook profile" class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-sm font-extrabold text-[#70263F] transition-all duration-300 ease-in-out hover:bg-[#E8BEC8]">f</a>
+
+                <a href="#" aria-label="Instagram profile" class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[#70263F] transition-all duration-300 ease-in-out hover:bg-[#E8BEC8]">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.8" r="1" fill="currentColor" stroke="none"/>
+                  </svg>
+                </a>
+
+                <a href="#" aria-label="Twitter profile" class="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[#70263F] transition-all duration-300 ease-in-out hover:bg-[#E8BEC8]">
+                  <svg viewBox="0 0 24 24" class="h-4 w-4" fill="currentColor">
+                    <path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.3l7.3-8.4L1.8 2h6.5l4.5 6.8L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/>
+                  </svg>
+                </a>
+              </div>
+
+              <span class="absolute bottom-3 left-3 rounded-full bg-white px-3 py-1 text-xs font-bold text-[#70263F]">Verified</span>
+            </div>
+
+            <div class="p-5">
+              <h3 class="font-extrabold text-[#351321] [font-family:'Plus_Jakarta_Sans',sans-serif]">Adam Fathy</h3>
+              <p class="mt-1 text-xs font-semibold text-[#A6536D]">Content & Copywriter</p>
+              <p class="mt-3 text-xs leading-5 text-[#796D71]">Finds the right words to make every message clear and memorable.</p>
+
+              <div class="mt-4 flex items-center justify-between border-t border-[#4B192D]/10 pt-4 text-xs">
+                <span class="font-bold text-[#30252A]">★ 4.8 <span class="font-normal text-[#796D71]">(63 reviews)</span></span>
+                <a href="#" class="font-bold text-[#70263F] transition-all duration-300 ease-in-out hover:text-[#A6536D] hover:underline">View profile ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="mt-10 text-center">
+          <a href="#contact" class="inline-flex items-center gap-2 rounded-full border border-[#70263F] px-6 py-3 text-sm font-bold text-[#70263F] transition-all duration-300 ease-in-out hover:bg-[#70263F] hover:text-white">
+            Meet more professionals →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contact" class="bg-[#351321] py-20 text-white sm:py-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+
+        <div class="grid gap-8 lg:grid-cols-2 lg:gap-10">
+
+          <div class="rounded-3xl border border-white/10 bg-white/10 p-6 shadow-lg sm:p-9">
+            <p class="text-xs font-extrabold uppercase text-[#E8BEC8]">Contact us</p>
+
+            <h2 class="mt-3 text-3xl font-extrabold sm:text-4xl [font-family:'Plus_Jakarta_Sans',sans-serif]">
+              Let's talk about your next project.
+            </h2>
+
+            <p class="mt-4 text-sm leading-7 text-white/70">
+              Tell us a little about what you have in mind. Our team will help you take the next step.
+            </p>
+
+            <form id="contactForm" class="mt-8 space-y-4">
+
+              <div class="grid gap-4 sm:grid-cols-2">
+
+                <div>
+                  <label for="name" class="mb-2 block text-xs font-bold text-white">Your Name</label>
+                  <input id="name" name="name" type="text" placeholder="Enter your name" required class="w-full rounded-xl border border-white/20 bg-white/10 px-4 py-3 text-sm text-white placeholder:text-white/50 transition-all duration-300 ease-in-out hover:border-[#A6536D] focus:border-[#913D59] focus:bg-white focus:text-[#30252A] focus:outline-none">
+                </div>
+
+                <div>
+                  <label for="email" class="mb-2 block text-xs font-bold text-white">Your Email</label>
+                  <input id="email" name="email" type="email" placeholder="name@example.com" required class="w-full rounded-xl border border-white/20 bg-white/10 px-4 py-3 text-sm text-white placeholder:text-white/50 transition-all duration-300 ease-in-out hover:border-[#A6536D] focus:border-[#913D59] focus:bg-white focus:text-[#30252A] focus:outline-none">
+                </div>
+
+              </div>
+
+              <div>
+                <label for="subject" class="mb-2 block text-xs font-bold text-white">Subject</label>
+                <input id="subject" name="subject" type="text" placeholder="What would you like to discuss?" required class="w-full rounded-xl border border-white/20 bg-white/10 px-4 py-3 text-sm text-white placeholder:text-white/50 transition-all duration-300 ease-in-out hover:border-[#A6536D] focus:border-[#913D59] focus:bg-white focus:text-[#30252A] focus:outline-none">
+              </div>
+
+              <div>
+                <label for="message" class="mb-2 block text-xs font-bold text-white">Your Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required class="w-full resize-y rounded-xl border border-white/20 bg-white/10 px-4 py-3 text-sm text-white placeholder:text-white/50 transition-all duration-300 ease-in-out hover:border-[#A6536D] focus:border-[#913D59] focus:bg-white focus:text-[#30252A] focus:outline-none"></textarea>
+              </div>
+
+              <button type="submit" class="w-full rounded-xl bg-[#E8BEC8] px-6 py-4 text-sm font-extrabold text-[#351321] transition-all duration-300 ease-in-out hover:bg-white">
+                Send Message
+              </button>
+
+              <p id="formNotice" class="hidden rounded-lg bg-white/10 px-4 py-3 text-xs text-[#E8BEC8]" role="status">
+                Thanks for reaching out! This demo form is ready to be connected to a backend.
+              </p>
+
+            </form>
+          </div>
+
+          <div class="flex flex-col justify-between gap-8 py-2 lg:py-5">
+
+            <div>
+              <p class="text-xs font-extrabold uppercase text-[#E8BEC8]">Contact information</p>
+
+              <h2 class="mt-3 max-w-lg text-3xl font-extrabold sm:text-4xl [font-family:'Plus_Jakarta_Sans',sans-serif]">
+                Good things happen when we connect.
+              </h2>
+
+              <p class="mt-4 max-w-lg text-sm leading-7 text-white/70">
+                Whether you're looking for your next collaborator or need a hand with a project, we'd love to hear from you.
+              </p>
+
+              <div class="mt-8 space-y-5">
+
+                <a href="mailto:hello@prolance.example" class="flex items-center gap-4">
+                  <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-white/10 text-xl text-[#E8BEC8]">✉</span>
+
+                  <span>
+                    <span class="block text-xs font-bold uppercase text-white/50">Email us</span>
+                    <span class="mt-1 block text-sm font-semibold text-white transition-all duration-300 ease-in-out hover:text-[#E8BEC8]">hello@prolance.example</span>
+                  </span>
+                </a>
+
+                <a href="tel:+201000000000" class="flex items-center gap-4">
+                  <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-white/10 text-xl text-[#E8BEC8]">⌕</span>
+
+                  <span>
+                    <span class="block text-xs font-bold uppercase text-white/50">Call us</span>
+                    <span class="mt-1 block text-sm font-semibold text-white transition-all duration-300 ease-in-out hover:text-[#E8BEC8]">+20 100000000</span>
+                  </span>
+                </a>
+
+                <div class="flex items-center gap-4">
+                  <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-white/10 text-xl text-[#E8BEC8]">⌖</span>
+
+                  <span>
+                    <span class="block text-xs font-bold uppercase text-white/50">Location</span>
+                    <span class="mt-1 block text-sm font-semibold text-white">Working with talent, worldwide</span>
+                  </span>
+                </div>
+
+              </div>
+            </div>
+
+            <div class="relative h-56 overflow-hidden rounded-2xl border border-[#E8BEC8]/40 bg-[#F8F1EC]">
+
+              <div class="absolute inset-0">
+
+                <div class="absolute -left-8 top-8 h-3 w-full rotate-12 rounded-full bg-white"></div>
+                <div class="absolute -left-8 top-24 h-4 w-full -rotate-12 rounded-full bg-white"></div>
+                <div class="absolute -left-8 bottom-8 h-3 w-full rotate-6 rounded-full bg-white"></div>
+
+                <div class="absolute left-1/5 -top-8 h-full w-3 rotate-12 rounded-full bg-white"></div>
+                <div class="absolute left-1/2 -top-8 h-full w-4 -rotate-12 rounded-full bg-white"></div>
+                <div class="absolute right-1/5 -top-8 h-full w-3 rotate-6 rounded-full bg-white"></div>
+
+              </div>
+
+              <div class="absolute left-5 top-5 h-12 w-20 rounded-full bg-[#E8BEC8]/50"></div>
+              <div class="absolute bottom-5 right-7 h-14 w-24 rounded-full bg-[#E8BEC8]/50"></div>
+
+              <div class="absolute left-1/4 top-2/5 h-2 w-2 rounded-full bg-[#A6536D]"></div>
+              <div class="absolute right-1/4 top-1/4 h-3 w-3 rounded-full bg-[#A6536D]"></div>
+              <div class="absolute bottom-1/4 left-1/3 h-2 w-2 rounded-full bg-[#A6536D]"></div>
+
+              <svg viewBox="0 0 520 220" class="absolute h-full w-full" fill="none">
+                <path d="M105 145 C145 135 155 85 215 95 S300 155 340 112 S395 65 425 78" stroke="#A6536D" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 8"/>
+              </svg>
+
+              <div class="absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 flex-col items-center">
+
+                <span class="flex h-12 w-12 items-center justify-center rounded-full border-4 border-white bg-[#70263F] text-white shadow-md">
+                  <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="2.5"/>
+                  </svg>
+                </span>
+
+                <span class="mt-2 rounded-full bg-white px-3 py-2 text-xs font-extrabold text-[#4B192D] shadow-md">PROLANCE</span>
+              </div>
+
+              <span class="absolute bottom-4 left-5 text-xs font-bold text-[#70263F]">CONNECTING TALENT EVERYWHERE</span>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="border-t border-white/10 bg-[#28101B] text-white">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 py-5 sm:flex-row lg:px-8">
+
+      <p class="text-xs text-white/50">© 2026 PROLANCE. All rights reserved.</p>
+
+      <div class="flex items-center gap-3">
+        <a href="#" aria-label="Facebook" class="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 text-sm font-bold transition-all duration-300 ease-in-out hover:border-[#E8BEC8] hover:bg-[#E8BEC8] hover:text-[#351321]">f</a>
+
+        <a href="#" aria-label="Instagram" class="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 text-sm font-bold transition-all duration-300 ease-in-out hover:border-[#E8BEC8] hover:bg-[#E8BEC8] hover:text-[#351321]">ig</a>
+
+        <a href="#" aria-label="Twitter" class="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 text-sm font-bold transition-all duration-300 ease-in-out hover:border-[#E8BEC8] hover:bg-[#E8BEC8] hover:text-[#351321]">𝕏</a>
+
+        <a href="#" aria-label="Pinterest" class="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 text-sm font-bold transition-all duration-300 ease-in-out hover:border-[#E8BEC8] hover:bg-[#E8BEC8] hover:text-[#351321]">p</a>
+      </div>
+
+    </div>
+  </div>
+
+  
+
+</body>
+</html>
